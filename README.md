@@ -1,20 +1,27 @@
-<<<<<<< HEAD
-# BLOG-writing-platform
-=======
-# React + Vite
+# Blog Writing Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web-based blogging platform where users can write, publish, edit, and organize articles through a clean, responsive interface. Designed as a general-purpose publishing app that can easily be extended with additional features and integrations.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **User Authentication:** Secure account creation, login, session handling, and logout.
+- **Create & Edit Blogs:** Draft, format, publish, update, and delete posts using a rich text editor.
+- **Browse & Discover Posts:** Read published articles across a responsive feed.
+- **Media & Image Uploads:** Upload and serve blog images via cloud storage.
+- **Responsive UI:** Adapts cleanly across desktop, tablet, and mobile screens.
 
-## React Compiler
+## Extensible Additions (Optional / Future Scope)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Search, Tags & Categories:** Filter posts by topic, tag, or keyword.
+- **Comments & Engagement:** Reader comments, likes, bookmarks, and author profiles.
+- **Drafts & Scheduling:** Save work-in-progress drafts or schedule posts for later.
+- **SEO & Analytics:** Custom slugs, meta descriptions, and view/read-time tracking.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 5beea93 (Initial commit)
+- **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3
+- **Build Tool:** Vite
+- **Backend / BaaS:** Appwrite
+- **Media Storage:** Cloudinary
+- **State Management:** Redux Toolkit
+- **Rich Text Editor:** TinyMCE
